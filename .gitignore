@@ -1,0 +1,45 @@
+# Environment files
+.env
+.env.*
+
+# Laravel dependencies
+/vendor
+/node_modules
+
+# Laravel storage
+/storage/*.key
+/storage/app/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+
+# Public storage symlink
+/public/storage
+
+# Logs
+*.log
+error_log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+
+# Testing
+.phpunit.result.cache
+
+# Build logs
+npm-debug.log
+yarn-error.log
+
+# Media and large files
+innovision/
+*.mp4
+*.sql
+*.zip
+*.pdf
+public/uploads/
